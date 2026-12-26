@@ -11,14 +11,14 @@
 ## Preview
 
 ### Liquid-Bubble Top Bar
-![DropTouch Liquid Bubble Bar](screenshots/bubble-bar-cyan.png)
+![DropTouch Liquid Bubble Bar](bubble-bar-cyan.png)
 
 ### Compact Icon-Only & Expanding Ripple Effects
-![DropTouch Compact Bar](screenshots/bubble-bar-compact.png)
-![DropTouch Ripple Burst](screenshots/bubble-bar-ripple.png)
+![DropTouch Compact Bar](bubble-bar-compact.png)
+![DropTouch Ripple Burst](bubble-bar-ripple.png)
 
 ### Interactive Boundary Editor & Settings
-![DropTouch Settings](screenshots/app-settings.png)
+![DropTouch Settings](app-settings.png)
 
 ---
 
@@ -44,7 +44,7 @@ When **Edges are ON**, the outer strips of your trackpad gain quick controls whi
 ---
 
 ## How to Run (No Installer Needed)
-1. Download **`DropTouch.exe`** from **[Releases](https://github.com/YOUR-USERNAME/DropTouch/releases)**.
+1. Download **`DropTouch.exe`** from **[Releases](https://github.com/nrmtatgthubofficial1/DropTouch/releases)**.
 2. Double-click **`DropTouch.exe`** to open.
 3. Press **`Alt + Copilot`** (or click **Enable Zones**) to turn edge controls ON/OFF.
 4. *(Optional)* Enable **Start on Windows boot** in **General & Themes** so it starts quietly in your system tray.
