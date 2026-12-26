@@ -51,9 +51,9 @@ When **Edges are ON**, the outer strips of your trackpad gain quick controls whi
 
 > **Windows SmartScreen Note:** Because `DropTouch.exe` is an independent, unsigned app, Windows may show *"Windows protected your PC"*. Click **More info** → **Run anyway**.
 
-### File Verification (`v1.0`)
+### File Verification (`v1.1`)
 - **File:** `DropTouch.exe` (267 KB)
-- **SHA-256:** `CC2E072251F61F021711F8B97DFD9D42DB1BD7478F741E854A2065C5FB55CB8B`
+- **SHA-256:** `259B0497649141011A61B2742C344B29B2F032B50AF6B0ED00CCCC5D346A5ACF`
 
 ---
 
