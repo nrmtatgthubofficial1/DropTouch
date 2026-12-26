@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36872088/README.md)
 # DropTouch
 
 > Turn your Windows laptop trackpad edges into smart controls for **brightness, volume, music seeking, quick buttons & shape gestures** — with smooth liquid-bubble animations.
