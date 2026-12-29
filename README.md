@@ -1,36 +1,76 @@
-# TrackPad Zones (Windows — Universal Edition)
+# DropTouch
 
-**Developer: NRMT**
+> Turn your Windows laptop trackpad edges into smart controls for **brightness, volume, music seeking, quick buttons, 180° screen rotate & shape gestures** — with smooth liquid-bubble animations.
 
-A fast, lightweight, 100% local open-source Windows reverse-engineering of **ZincWolf Trackpad**, engineered to run smoothly on **both modern Windows 11 laptops and older 10–15-year-old laptops**.
+**Developer:** NRMT  
+**Platform:** Windows 7 SP1 / 8 / 8.1 / 10 / 11 (64-bit, lightweight — runs smoothly even on older laptops)  
+**Download:** Grab `DropTouch.exe` from the **[Releases](https://github.com/nrmtatgthubofficial1/DropTouch/releases)** page on the right!
 
-## Quick Start
+---
 
-Double-click **`TrackPadZones.exe`** (or run `.\build.ps1` anytime to rebuild from `src\`). No installers, no external packages, no `.winmd` dependencies!
+## Preview
 
-## Key Controls
+### What's New in v1.2 (Rotate Screen 180°)
+![DropTouch v1.2 What's New](DropTouch%20v1.2%20whatsnew%20sc.png)
+![DropTouch v1.2 Settings](DropTouch%20v1.2%20screenshot%201.png)
 
-- **Toggle ON / OFF:** **`Alt + Copilot`** (modern laptops) **OR** customizable universal hotkey (default **`Ctrl + Alt + Z`** — works on older laptops without a Copilot key!).
-- **Emergency Unlock:** double-tap **`Esc`** (or **`Ctrl + Alt + Esc`**).
-- **System Tray:** switch Profiles, toggle Bottom-Right Mini-Pad, force normal trackpad, or exit anytime.
+### Liquid-Bubble Top Bar
+![DropTouch Liquid Bubble Bar](bubble-bar-cyan.png)
 
-## Zones & New Features (v5)
+### Compact Icon-Only & Expanding Ripple Effects
+![DropTouch Compact Bar](bubble-bar-compact.png)
+![DropTouch Ripple Burst](bubble-bar-ripple.png)
 
-- **Slim Default Boundaries:** Left `4%`, Right `4%`, Top `5%`, Bottom `9.1%` (drag lines or use sliders in **Pad & Boundaries**).
-- **Left / Right Edge Actions:** Volume, Screen Brightness (`WMI` → `DDC/CI` external monitor fallback), Vertical Scroll, **Horizontal Scroll**, Zoom, **Switch Browser Tabs**, **Undo/Redo**, **Window Opacity**, or Disabled.
-- **Top Edge:** Quick tap runs immediately; **hold ~2.2s** to pop up the floating button bar (46 built-in presets including Pin On Top, Task Manager, Clipboard History, Terminal, Voice Typing, Minimize/Maximize/Close, plus custom hotkeys & apps/URLs).
-- **Bottom Edge (50/50 split + Global YouTube Music):** Double-tap Left = **Previous Track**, Double-tap Right = **Next Track**, Slide full bar = **Global Seek Track** (live timestamp on Win 10/11 via late-bound SMTC, media-key fallback on older Windows!).
-- **Optional 4-Corner Quick Tap Shortcuts** inside **Pad & Boundaries**.
-- **Center Area:** Cursor moves **only inside the Center** when Edge Mode is ON (synced checkbox in `Pad & Boundaries` & `General`). Center Shape Gestures start **OFF** by default.
-- **Profiles & Per-App Auto-Switch:** `Default`, `Music & Video`, `Study & Coding`, `Presentation` + save your own custom profiles and optionally auto-switch by active app (`vlc`, `Code`, `POWERPNT`, `brave`, etc.)!
-- **Themes & Multi-Monitor HUD:** `Cyber Cyan`, `OLED Pure Black`, `Emerald Studio`, `Sunset Amber`, `Minimal Monochrome`, adjustable opacity/scale/position, active-monitor following, optional chime, and **Performance / Low-CPU Mode**.
-- **Export / Import JSON** + automatic `config.json.bak` recovery.
+---
 
-## Compatibility & Stability (Old & New Laptops)
+## What It Does
+When **Edges are ON**, the outer strips of your trackpad gain quick controls while the center stays as your normal mouse:
 
-- **Pure .NET Framework 4.x binary** — zero hard WinRT `.winmd` links so it loads cleanly even on Windows 7 SP1 / 8 / 8.1 / 10 / 11!
-- **Legacy Screen-Edge Fallback** — auto-activates if a 10–15-year-old laptop lacks a Windows Precision Touchpad HID device.
-- **0% Idle CPU** — watchdog timer sleeps completely while no finger is touching the pad.
-- **Sleep / Wake Recovery + Hot-Plug Detection** (`WM_INPUT_DEVICE_CHANGE` + `PowerModes.Resume`).
-- **Crash Safety Net** — unhandled errors unhook mouse/keyboard hooks immediately and log to `%AppData%\TrackPadZones\crash.log`.
-- **100% safe & local** — zero network access, zero keylogging, zero admin rights required.
+| Zone | Action |
+|---|---|
+| **Left Edge** | Slide up/down for **Screen Brightness** (customizable) |
+| **Right Edge** | Slide up/down for **Volume** (customizable) |
+| **Top Edge** | Tap a button immediately — or **slide horizontally** to pop up the floating liquid-bubble bar and release to trigger |
+| **Bottom Edge** | **Double-tap Left** = Previous Track • **Double-tap Right** = Next Track • **Slide full bar** = Seek forward/back in YouTube Music / Spotify / browsers |
+| **Center** | Normal mouse pointer *(optional Center Shape Gestures — OFF by default; tap the **Gesture** button on the top bar anytime)* |
+
+## Highlights
+- **Toggle Anytime:** `Alt + Copilot` (or `Ctrl + Alt + Z` on laptops without a Copilot key)
+- **Emergency Unlock:** Double-tap `Esc` anytime to immediately return to full normal trackpad
+- **180° Screen Rotate (Optional — OFF by Default):** Flip your display 180° or back to normal from the top bar (built for 180° hinge laptops) — enable via **What's New** or **Pad & Boundaries → Use Now**
+- **Auto-Activate on Startup:** Edge Mode turns ON automatically on launch/boot, and the Windows startup path self-heals if you move or rename `DropTouch.exe`
+- **Liquid-Bubble Animations:** Choose `Bouncy`, `Smooth`, or `Off` (plus Compact icon-only mode & **7 glass themes** including *Cyber Cyan*, *Ocean Pearl*, and *Rose Quartz*)
+- **56 Built-In Presets:** Rotate 180°, Media, YouTube Music, Battery Status, Screenshots, Zoom, Virtual Desktops, Clipboard History, Pin Window, custom shortcuts & apps/URLs
+- **Profiles & Layout Chips:** `Slim`, `Balanced`, `Media`, `Gaming`, `Swap L ↔ R`, plus optional per-app auto-switch
+- **Ultra-Lightweight:** Uses virtually 0% CPU when idle; includes **Performance Mode** and legacy screen-edge fallback for older laptops
+
+---
+
+## How to Run (No Installer Needed)
+1. Download **`DropTouch.exe`** from **[Releases](https://github.com/nrmtatgthubofficial1/DropTouch/releases)**.
+2. Double-click **`DropTouch.exe`** to open.
+3. Press **`Alt + Copilot`** (or click **Enable Zones**) to turn edge controls ON/OFF.
+4. *(Optional)* Enable **Start on Windows boot** in **General & Themes** so it starts quietly in your system tray.
+
+> **Windows SmartScreen Note:** Because `DropTouch.exe` is an independent, unsigned app, Windows may show *"Windows protected your PC"*. Click **More info** → **Run anyway**.
+
+### File Verification (`v1.2`)
+- **File:** `DropTouch.exe`
+- **SHA-256:** Shown directly next to `DropTouch.exe` under **Assets** on the **[Releases](https://github.com/nrmtatgthubofficial1/DropTouch/releases)** page.
+
+---
+
+## Safety & Privacy
+- **100% Local** — Zero internet access, zero telemetry, zero accounts
+- **Zero Keylogging** — Only checks trigger hotkeys (`Alt` / `Ctrl` / `Copilot` / `Z` / `Esc×2`)
+- **No Admin / No Drivers** — Uses standard Windows APIs only; closing the app instantly restores your normal trackpad
+
+---
+
+## Feedback & Bug Reports
+Found a bug, have a feature idea, or want to share your setup?  
+Open an **Issue** or post in **Discussions** at the top of this page!
+
+---
+
+*Copyright © 2026 NRMT. All Rights Reserved. See [LICENSE](LICENSE) for details.*
